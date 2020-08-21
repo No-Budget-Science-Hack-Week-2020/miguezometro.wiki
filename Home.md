@@ -8,11 +8,11 @@ Os entregáveis são o produto do nosso trabalho na No-budget Science Hack Week 
 * [Artigos da Wikipédia para melhorar (bonus)](https://github.com/gabriellovate/miguezometro/wiki/Artigos-da-Wikip%C3%A9dia-para-melhorar-(bonus))  
 # Pautas e anotações  
 Aqui você pode ter acesso ao que foi discutido em nossas reuniões:  
-[Reunião 01 (13/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-01)  
-Reunião 02 (17/08)  
+* [Reunião 01 (13/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-01)  
+* Reunião 02 (17/08)  
 # Apresentações  
 Aqui voc6e pode ver as apresentações que criamos para comunicar o nosso projeto para a comunidade do No-budget Science Hack Week:
-Apresentação 01 (14/08)  
+* Apresentação 01 (14/08)  
 # Outros  
 Aqui você encontra coisas que não se enquadram nas outras categorias :sweat_smile:  
-Bibliografia e materiais interessantes  
+* Bibliografia e materiais interessantes  
