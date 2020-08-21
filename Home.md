@@ -11,7 +11,7 @@ Aqui você pode ter acesso ao que foi discutido em nossas reuniões:
 * [Reunião 01 (13/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-01)  
 * Reunião 02 (17/08)  
 # Apresentações  
-Aqui voc6e pode ver as apresentações que criamos para comunicar o nosso projeto para a comunidade do No-budget Science Hack Week:
+Aqui você pode ver as apresentações que criamos para comunicar o nosso projeto para a comunidade do No-budget Science Hack Week:
 * Apresentação 01 (14/08)  
 # Outros  
 Aqui você encontra coisas que não se enquadram nas outras categorias :sweat_smile:  
