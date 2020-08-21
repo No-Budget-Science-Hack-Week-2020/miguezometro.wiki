@@ -14,5 +14,5 @@ Reunião 02 (17/08)
 Aqui voc6e pode ver as apresentações que criamos para comunicar o nosso projeto para a comunidade do No-budget Science Hack Week:
 Apresentação 01 (14/08)  
 # Outros  
-Aqui você encontra coisas que não se enquadram nas outras categorias :sweat_smile:
+Aqui você encontra coisas que não se enquadram nas outras categorias :sweat_smile:  
 Bibliografia e materiais interessantes  
