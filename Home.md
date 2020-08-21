@@ -1,9 +1,3 @@
-# Plataformas
-Drive do projeto  
-GitHub do projeto  
-Trello do projeto  
-Sala Precisa (sala fixa do Google Meet)  
-Grupo do Telegram  
 # Entregáveis  
 Forms da enquete  
 Lista de periódicos do Scielo (clicar em listar arquivo em .csv)  
