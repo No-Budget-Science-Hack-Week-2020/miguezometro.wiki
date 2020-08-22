@@ -15,4 +15,4 @@
    * Apresentação 01 (14/08)
    * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
  * Outros
-   * Bibliografia e materiais interessantes
+   * [Revisão bibliográfica e materiais interessantes](https://github.com/gabriellovate/miguezometro/wiki/Revis%C3%A3o-bibliogr%C3%A1fica-e-materiais-interessantes)
