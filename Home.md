@@ -33,4 +33,4 @@ Comunicações sobre o projeto que foram feitas durante a HackWeek:
 # Outros  
 
 Aqui você encontra coisas que não se enquadram nas outras categorias :sweat_smile:  
-* Bibliografia e materiais interessantes  
+* [Revisão bibliográfica e materiais interessantes](https://github.com/gabriellovate/miguezometro/wiki/Revis%C3%A3o-bibliogr%C3%A1fica-e-materiais-interessantes)
