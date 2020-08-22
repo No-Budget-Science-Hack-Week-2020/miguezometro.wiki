@@ -16,3 +16,5 @@
 * Inicialmente estávamos extraindo apenas as edições mais antigas, isso demonstrou alguns problemas pois algumas revistas as edições mais antigas são dos anos 70, 50. Então não faria sentido para o nosso propósito extrair. 
 
 * Dado isso, agora estamos extraindo apenas artigos de 2010 e, caso não haja uma edição de 2010 de uma determinada revista, extraímos da edição mais antiga.
+
+* Do total de 38 periódicos brasileiros do SciELO, conseguimos raspar e testar 32.
