@@ -23,6 +23,13 @@ Aqui você pode ter acesso ao que foi discutido em nossas reuniões:
 * [Reunião 02 (17/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-01)
 * [Reunião 03 (21/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-03)
 
+# Metodologias
+
+Metodologias que utilizamos ou desenvolvemos durante a HackWeek:
+
+* [Artigo original do TOP Factor](https://science.sciencemag.org/content/348/6242/1422.full)
+* [Documento com as *guidelines* do TOP Factor](https://osf.io/9f6gx/wiki/Guidelines/)
+* [Metodologia para seleção dos periódicos do SciELO](https://github.com/gabriellovate/miguezometro/wiki/Metodologia-para-sele%C3%A7%C3%A3o-dos-peri%C3%B3dicos-SciELO)
 # Apresentações e relatórios
 
 Comunicações sobre o projeto que foram feitas durante a HackWeek:
