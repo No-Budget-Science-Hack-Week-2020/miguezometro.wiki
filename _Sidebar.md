@@ -6,6 +6,7 @@
  * [Reuniões](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%B5es)
    * [Reunião 01 (13/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-01)
    * [Reunião 02 (17/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-02)
+   * [Reunião 03 (21/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-03)
  * Apresentações
    * Apresentação 01 (14/08)
  * Outros
