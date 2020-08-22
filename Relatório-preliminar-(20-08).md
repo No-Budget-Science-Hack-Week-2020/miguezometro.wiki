@@ -15,10 +15,10 @@
 
 
 * Resumo
-  * 1.0 Introdução
-  * 2.0 Problema
-  * 3.0 Objetivos
-  * 4.0 Metodologia e Resultados preliminares
+  * [1.0 Introdução](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08)#10-introdu%C3%A7%C3%A3o)
+  * [2.0 Problema](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08)#20-problema-investigado)
+  * [3.0 Objetivos](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08)#30-objetivos)
+  * [4.0 Metodologia e Resultados preliminares](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08)#40-metodologia-e-dados-preliminares)
 
 ## Resumo
 
