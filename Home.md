@@ -2,8 +2,9 @@
 
 Os entregáveis são o produto do nosso trabalho na No-budget Science Hack Week 2020.
 
-* Forms da enquete  
-* Lista de periódicos do Scielo (clicar em listar arquivo em .csv)  
+* [Forms da enquete](https://forms.gle/FGgLtCbnRhzKgfxMA)
+* [Lista de periódicos do Scielo que foram testados](https://github.com/gabriellovate/miguezometro/blob/master/scielo_scraper/data/journals_cienciabio.csv)
+* Avaliação de critérios do [TOP Factor](https://topfactor.org/) em periódicos brasileiros - [CSV](https://github.com/gabriellovate/miguezometro/blob/master/visualizacoes/data/topfactor_sheet1.csv)
 * [SciELO scraper](https://github.com/gabriellovate/miguezometro/tree/master/scielo_scraper)  
 * [Migué-Detector](https://github.com/jvfe/migue-detector) 
 * [Visualisações dos dados](https://github.com/gabriellovate/miguezometro/tree/master/visualizacoes)  
@@ -16,10 +17,12 @@ Aqui você pode ter acesso ao que foi discutido em nossas reuniões:
 * [Reunião 02 (17/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-01)
 * [Reunião 03 (21/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-03)
 
-# Apresentações  
+# Apresentações e relatórios
 
-Aqui você pode ver as apresentações que criamos para comunicar o nosso projeto para a comunidade do No-budget Science Hack Week:
-* Apresentação 01 (14/08)  
+Comunicações sobre o projeto que foram feitas durante a HackWeek:
+ 
+* Apresentação 01 (14/08)
+* Relatório preliminar (20/08)
 
 # Outros  
 
