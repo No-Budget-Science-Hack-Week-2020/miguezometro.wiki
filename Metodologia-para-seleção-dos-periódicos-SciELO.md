@@ -17,4 +17,4 @@
 
 * Dado isso, agora estamos extraindo apenas artigos de 2010 e, caso não haja uma edição de 2010 de uma determinada revista, extraímos da edição mais antiga.
 
-* Do total de 38 periódicos brasileiros do SciELO, conseguimos raspar e testar 32.
+* Do total de 38 periódicos brasileiros de Ciências Biológicas do SciELO, conseguimos raspar e testar 32.
