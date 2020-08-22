@@ -20,3 +20,4 @@
    * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
  * Outros
    * [Revisão bibliográfica e materiais interessantes](https://github.com/gabriellovate/miguezometro/wiki/Revis%C3%A3o-bibliogr%C3%A1fica-e-materiais-interessantes)
+   * [Dificuldades encontradas](https://github.com/gabriellovate/miguezometro/wiki/Dificuldades-encontradas)
