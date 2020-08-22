@@ -15,7 +15,6 @@
    * [Artigo original do TOP Factor](https://science.sciencemag.org/content/348/6242/1422.full)
    * [Documento com as *guidelines* do TOP Factor](https://osf.io/9f6gx/wiki/Guidelines/)
    * [Metodologia para seleção dos periódicos do SciELO](https://github.com/gabriellovate/miguezometro/wiki/Metodologia-para-sele%C3%A7%C3%A3o-dos-peri%C3%B3dicos-SciELO)
-# Apresentações e relatórios
  * Apresentações e relatórios
    * Apresentação 01 (14/08)
    * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
