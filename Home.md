@@ -9,7 +9,7 @@ Esse trabalho foi realizado por um grupo formado durante a hackathon No Budget S
 Os entregáveis são o produto do nosso trabalho na No-budget Science Hack Week 2020.
 
 * [Forms da enquete](https://forms.gle/FGgLtCbnRhzKgfxMA)
-* [Lista de periódicos do Scielo que foram testados](https://github.com/gabriellovate/miguezometro/blob/master/scielo_scraper/data/journals_cienciabio.csv) https://github.com/gabriellovate/miguezometro/wiki
+* [Lista de periódicos do Scielo que foram testados](https://github.com/gabriellovate/miguezometro/blob/master/scielo_scraper/data/journals_cienciabio.csv) - Apenas os brasileiros
 * Avaliação de critérios do [TOP Factor](https://topfactor.org/) em periódicos brasileiros - [CSV](https://github.com/gabriellovate/miguezometro/blob/master/visualizacoes/data/topfactor_sheet1.csv)
 * [SciELO scraper](https://github.com/gabriellovate/miguezometro/tree/master/scielo_scraper)  
 * [Migué-Detector](https://github.com/jvfe/migue-detector) 
