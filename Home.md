@@ -34,7 +34,7 @@ Metodologias que utilizamos ou desenvolvemos durante a HackWeek:
 
 Comunicações sobre o projeto que foram feitas durante a HackWeek:
  
-* [Apresentação 01 (14/08)](https://www.canva.com/design/DAEEyR4TJV8/ijIKWBAHlhutF4dBowggHQ/view?utm_content=DAEEyR4TJV8&utm_campaign=designshare&utm_medium=link&utm_source=homepage_design_menu)
+* [Apresentação 01 (14/08)](https://mfr.osf.io/render?url=https://osf.io/bp5rf/?direct%26mode=render%26action=download%26mode=render)
 * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
 
 # Outros  
