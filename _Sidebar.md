@@ -5,7 +5,7 @@
    * Artigos da Wikipédia para melhorar (bonus)
  * [Reuniões](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%B5es)
    * [Reunião 01 (13/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-01)
-   * Reunião 02 (17/08)
+   * [Reunião 02 (17/08)](https://github.com/gabriellovate/miguezometro/wiki/Reuni%C3%A3o-02)
  * Apresentações
    * Apresentação 01 (14/08)
  * Outros
