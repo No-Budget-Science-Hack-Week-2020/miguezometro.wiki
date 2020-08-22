@@ -32,7 +32,8 @@
 
 * Miguezômetro vs Abertômetro
    * A escolha do nome foi por uma questão de fazer um projeto que parecia divertido, ao mesmo tempo que tentamos conscientizar da necessidade de dados abertos.
-   * * Sobre a identificação das palavras relacionadas a dados abertos, realmente não consegui entender o que foi feito pelo que foi descrito. São palavras cuja presença nas instruções se correlacionam com TOPScore alto? Precisa descrever melhor o método…
+
+* Sobre a identificação das palavras relacionadas a dados abertos, realmente não consegui entender o que foi feito pelo que foi descrito. São palavras cuja presença nas instruções se correlacionam com TOPScore alto? Precisa descrever melhor o método…
    * Colocar isso em discussão no Slack.
 
 * “Sobre os TOPScores, achei legal, mas acho que seria interessante fazer uma análise separada dos diferentes itens pra ver quais práticas têm um pouco mais de adesão pelos journals e quais não tem quase nenhuma.”
