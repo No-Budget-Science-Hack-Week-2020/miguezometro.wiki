@@ -16,7 +16,7 @@
    * [Documento com as *guidelines* do TOP Factor](https://osf.io/9f6gx/wiki/Guidelines/)
    * [Metodologia para seleção dos periódicos do SciELO](https://github.com/gabriellovate/miguezometro/wiki/Metodologia-para-sele%C3%A7%C3%A3o-dos-peri%C3%B3dicos-SciELO)
  * Apresentações e relatórios
-   * Apresentação 01 (14/08)
+   * [Apresentação 01 (14/08)](https://mfr.osf.io/render?url=https://osf.io/bp5rf/?direct%26mode=render%26action=download%26mode=render)
    * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
  * Outros
    * [Revisão bibliográfica e materiais interessantes](https://github.com/gabriellovate/miguezometro/wiki/Revis%C3%A3o-bibliogr%C3%A1fica-e-materiais-interessantes)
