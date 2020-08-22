@@ -22,7 +22,7 @@ Aqui você pode ter acesso ao que foi discutido em nossas reuniões:
 Comunicações sobre o projeto que foram feitas durante a HackWeek:
  
 * Apresentação 01 (14/08)
-* Relatório preliminar (20/08)
+* [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
 
 # Outros  
 
