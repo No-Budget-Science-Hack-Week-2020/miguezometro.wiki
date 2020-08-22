@@ -1,4 +1,4 @@
-# Breve Introdução
+# Introdução
 
 Esse trabalho foi realizado por um grupo formado durante a hackathon No Budget Science Hackweek 2020. Nós desenvolvemos projetos relacionados à abertura e transparência de dados científicos.
 
