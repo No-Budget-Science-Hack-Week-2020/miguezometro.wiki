@@ -44,9 +44,31 @@ Comunicações sobre o projeto que foram feitas durante a HackWeek:
 
 Algumas ideias foram discutidas no árduo caminho até cavaleiro Jedi.
 
+#### Migué-Detector
+
+* Expandir bastante o vocabulário
+* Abrir funcionalidades para outras plataformas, que não apenas o PMC.
+* Talvez torná-lo um "abertômetro"? Reforçar aspectos positivos na disponibilização de dados, ao invés de julgar os semi-abertos.
+* Disponibilizá-lo em repositórios centralizados - Firefox extensions; Chrome Web Store.
+
+#### *Link rotting* no Scielo
+
+* Expandir a análise para outros journals de outras áreas.
+* Analisar mais a fundo nossos links, o que eles significam, de que seções dos artigos eles vêm.
+* Tornar o código mais generalizável - Suportar outros domínios.
+* Transformar nosso *starter code* em uma biblioteca Python para mineração de texto no Scielo!
+
+#### Questionário
+
 * Enviar o projeto para um comitê de ética em pesquisa, a fim de aprovar o questionário para distribuição entre diferentes pesquisadores brasileiros, auxiliando a ter uma ideia sobre a atual aderência desses pesquisadores aos dados abertos. Esse conhecimento poderia auxiliar a incentivar posteriormente a ciência aberta no Brasil.
 
-* Apesar da métrica do TopFactor ser muito relevante para revistas internacionais, algumas revistas brasileiras não se enquadravam nas categorias descritas no questionário por eles disponibilizado. No entanto, algumas revistas pareciam ter políticas um passo a frente em relação aos dados abertos (exemplo: solicitando os datasets de dados genômicos), em comparação com outras que nem ao menos descrevem.
+#### TOP Factor
+
+* Apesar da métrica do TOP Factor ser muito relevante para revistas internacionais, algumas revistas brasileiras não se enquadravam nas categorias descritas no questionário por eles disponibilizado. No entanto, algumas revistas pareciam ter políticas um passo a frente em relação aos dados abertos (exemplo: solicitando os datasets de dados genômicos), em comparação com outras que nem ao menos descrevem.
+
+#### Wikipédia
+
+* Melhorar artigos relacionados a dados abertos e ciência aberta na wikipédia lusófona.
 
 # Outros  
 
