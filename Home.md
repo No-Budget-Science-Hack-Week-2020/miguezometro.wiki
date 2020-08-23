@@ -13,7 +13,8 @@ Os entregáveis são o produto do nosso trabalho na No-budget Science Hack Week 
 * Avaliação de critérios do [TOP Factor](https://topfactor.org/) em periódicos brasileiros - [CSV](https://github.com/gabriellovate/miguezometro/blob/master/visualizacoes/data/topfactor_sheet1.csv)
 * [SciELO scraper](https://github.com/gabriellovate/miguezometro/tree/master/scielo_scraper)  
 * [Migué-Detector](https://github.com/jvfe/migue-detector) 
-* [Visualizações dos dados](https://github.com/gabriellovate/miguezometro/tree/master/visualizacoes)  
+* [Visualizações dos dados](https://github.com/gabriellovate/miguezometro/tree/master/visualizacoes)
+   * [Plots gerados](https://github.com/gabriellovate/miguezometro/tree/master/visualizacoes/plots)
 * [Artigos da Wikipédia para melhorar (bonus)](https://github.com/gabriellovate/miguezometro/wiki/Artigos-da-Wikip%C3%A9dia-para-melhorar-(bonus))  
 
 # Pautas e anotações  
