@@ -1,5 +1,0 @@
-Algumas ideias foram discutidas no árduo caminho até cavaleiro Jedi.
-
-* Enviar o projeto para um comitê de ética em pesquisa, a fim de aprovar o questionário para distribuição entre diferentes pesquisadores brasileiros, auxiliando a ter uma ideia sobre a atual aderência desses pesquisadores aos dados abertos. Esse conhecimento poderia auxiliar a incentivar posteriormente a ciência aberta no Brasil.
-
-* Apesar da métrica do TopFactor ser muito relevante para revistas internacionais, algumas revistas brasileiras não se enquadravam nas categorias descritas no questionário por eles disponibilizado. No entanto, algumas revistas pareciam ter políticas um passo a frente em relação aos dados abertos (exemplo: solicitando os datasets de dados genômicos), em comparação com outras que nem ao menos descrevem 
