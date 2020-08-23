@@ -38,6 +38,14 @@ Comunicações sobre o projeto que foram feitas durante a HackWeek:
 * [Apresentação 01 (14/08)](https://mfr.osf.io/render?url=https://osf.io/bp5rf/?direct%26mode=render%26action=download%26mode=render)
 * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
 
+# Perspectivas futuras 
+
+Algumas ideias foram discutidas no árduo caminho até cavaleiro Jedi.
+
+* Enviar o projeto para um comitê de ética em pesquisa, a fim de aprovar o questionário para distribuição entre diferentes pesquisadores brasileiros, auxiliando a ter uma ideia sobre a atual aderência desses pesquisadores aos dados abertos. Esse conhecimento poderia auxiliar a incentivar posteriormente a ciência aberta no Brasil.
+
+* Apesar da métrica do TopFactor ser muito relevante para revistas internacionais, algumas revistas brasileiras não se enquadravam nas categorias descritas no questionário por eles disponibilizado. No entanto, algumas revistas pareciam ter políticas um passo a frente em relação aos dados abertos (exemplo: solicitando os datasets de dados genômicos), em comparação com outras que nem ao menos descrevem.
+
 # Outros  
 
 Aqui você encontra coisas que não se enquadram nas outras categorias :sweat_smile:  
