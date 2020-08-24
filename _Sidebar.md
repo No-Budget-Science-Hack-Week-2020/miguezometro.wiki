@@ -18,6 +18,8 @@
  * [Apresentações e relatórios](https://github.com/No-Budget-Science-Hack-Week-2020/miguezometro/wiki#apresenta%C3%A7%C3%B5es-e-relat%C3%B3rios)
    * [Apresentação 01 (14/08)](https://mfr.osf.io/render?url=https://osf.io/bp5rf/?direct%26mode=render%26action=download%26mode=render)
    * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
+   * [Apresentação 02 (24/08)](https://mfr.osf.io/render?url=https://osf.io/6mab8/?direct%26mode=render%26action=download%26mode=render)
+   * [Roteiro da Apresentação 02 (24/08)](https://mfr.osf.io/render?url=https://osf.io/nh3zk/?direct%26mode=render%26action=download%26mode=render)
  * [Perspectivas futuras](https://github.com/No-Budget-Science-Hack-Week-2020/miguezometro/wiki#perspectivas-futuras)
  * [Outros](https://github.com/No-Budget-Science-Hack-Week-2020/miguezometro/wiki#outros)
    * [Revisão bibliográfica e materiais interessantes](https://github.com/gabriellovate/miguezometro/wiki/Revis%C3%A3o-bibliogr%C3%A1fica-e-materiais-interessantes)
