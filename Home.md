@@ -39,6 +39,8 @@ Comunicações sobre o projeto que foram feitas durante a HackWeek:
  
 * [Apresentação 01 (14/08)](https://mfr.osf.io/render?url=https://osf.io/bp5rf/?direct%26mode=render%26action=download%26mode=render)
 * [Relatório preliminar (20/08)](https://github.com/gabriellovate/miguezometro/wiki/Relat%C3%B3rio-preliminar-(20-08))
+* [Apresentação 02 (24/08)](https://mfr.osf.io/render?url=https://osf.io/6mab8/?direct%26mode=render%26action=download%26mode=render)
+* [Roteiro da Apresentação 02 (24/08)](https://mfr.osf.io/render?url=https://osf.io/nh3zk/?direct%26mode=render%26action=download%26mode=render)
 
 # Perspectivas futuras 
 
