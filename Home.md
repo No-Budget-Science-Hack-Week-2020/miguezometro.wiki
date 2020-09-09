@@ -8,6 +8,7 @@ Esse trabalho foi realizado por um grupo formado durante a hackathon No Budget S
 
 * Gabriel Lencioni Lovate  <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/gabriellovate"><img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/master/svgs/brands/twitter.svg" alt="twitter" width="15"/></a>
 * João Vitor Ferreira Cavalcante <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/jvcavv"><img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/master/svgs/brands/twitter.svg" alt="twitter" width="15"/></a>
+* Cristal Villalba <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/aunicorn1o"><img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/master/svgs/brands/twitter.svg" alt="twitter" width="15"/></a>
 * Tiago Lubiana <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/lubianat"><img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/master/svgs/brands/twitter.svg" alt="twitter" width="15"/></a>
 
 # Entregáveis  
