@@ -1,4 +1,5 @@
  * [Home](https://github.com/gabriellovate/miguezometro/wiki)
+ * [Integrantes](https://github.com/No-Budget-Science-Hack-Week-2020/miguezometro/wiki#integrantes)
  * [Entregáveis](https://github.com/No-Budget-Science-Hack-Week-2020/miguezometro/wiki#entreg%C3%A1veis)
    * [Forms da enquete](https://forms.gle/FGgLtCbnRhzKgfxMA)
    * [Lista de periódicos do Scielo que foram testados](https://github.com/gabriellovate/miguezometro/blob/master/scielo_scraper/data/journals_cienciabio.csv) - Apenas os brasileiros
